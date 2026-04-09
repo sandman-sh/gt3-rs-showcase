@@ -1,0 +1,25 @@
+{
+  "name": "porsche-911-gt3-rs-3d-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A cinematic Porsche 911 GT3 RS 3D scroll-driven landing page built with React, Vite, and Three.js.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.183.2",
+    "@react-three/fiber": "^8.18.0",
+    "@react-three/drei": "^9.122.0",
+    "postprocessing": "^6.36.4",
+    "@react-three/postprocessing": "^2.16.3"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "@vitejs/plugin-react": "^4.2.0"
+  }
+}
